@@ -1,0 +1,22 @@
+{
+  "app": {
+    "app_id": "YOUR_ZALO_APP_ID",
+    "version": "1.0.0",
+    "app_name": "FoodZalo",
+    "icon": "icon.png",
+    "description": "Ứng dụng giao đồ ăn nhanh chóng",
+    "pages": [
+      "src/main"
+    ],
+    "permission": [
+      "getUserInfo",
+      "getLocation",
+      "shareApp"
+    ],
+    "window": {
+      "statusBarColor": "#ffffff",
+      "headerTitle": "FoodZalo",
+      "headerBackgroundColor": "#ffffff"
+    }
+  }
+}
